@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="FlexDev: um processo ágil, iterativo e flexível para o PDS Corporativo.">
+  <title>FlexDev | Processo ágil para o PDS Corporativo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#101b2d",
+            navy: "#172842",
+            teal: "#12b8a6",
+            lime: "#c5e86c",
+            mist: "#f3f6f7",
+            muted: "#617080"
+          },
+          boxShadow: {
+            card: "0 16px 40px rgba(16, 27, 45, .08)"
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mermaid { min-width: 700px; text-align: center; }
+    .diagram-scroll { scrollbar-color: #12b8a6 #e7edef; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body class="bg-mist text-ink antialiased">
+  <header class="relative overflow-hidden bg-ink text-white">
+    <div aria-hidden="true" class="absolute -right-24 -top-32 h-96 w-96 rounded-full bg-teal/20 blur-3xl"></div>
+    <div aria-hidden="true" class="absolute -bottom-48 left-1/3 h-80 w-80 rounded-full bg-lime/10 blur-3xl"></div>
+    <div class="relative mx-auto max-w-6xl px-5 pb-16 pt-6 sm:px-8 lg:pb-24">
+      <nav class="flex items-center justify-between gap-6" aria-label="Navegação principal">
+        <a href="#" class="flex items-center gap-3 font-bold tracking-tight" aria-label="FlexDev, início">
+          <span class="grid h-10 w-10 place-items-center rounded-xl bg-teal text-lg text-ink">F</span>
+          <span class="text-xl">Flex<span class="text-teal">Dev</span></span>
+        </a>
+        <div class="hidden flex-wrap justify-end gap-x-6 gap-y-2 text-sm text-slate-300 md:flex">
+          <a class="transition hover:text-lime" href="#ciclo">Ciclo de vida</a>
+          <a class="transition hover:text-lime" href="#diagrama">Diagrama</a>
+          <a class="transition hover:text-lime" href="#atividades">Atividades</a>
+          <a class="transition hover:text-lime" href="#papeis">Papéis</a>
+          <a class="transition hover:text-lime" href="#liberdade">Flexibilidade</a>
+        </div>
+      </nav>
+
+      <div class="grid items-center gap-12 pt-16 md:grid-cols-[1.2fr_.8fr] md:pt-24">
+        <div>
+          <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[.18em] text-lime">
+            <span class="h-2 w-2 rounded-full bg-teal"></span>
+            Processo ágil · PDS Corporativo
+          </p>
+          <h1 class="max-w-3xl text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+            Entregar valor.<br><span class="text-teal">Aprender sempre.</span>
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+            Um processo iterativo e incremental que combina estrutura suficiente para avançar com liberdade para a equipe escolher como trabalhar.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#ciclo" class="rounded-xl bg-lime px-5 py-3 font-bold text-ink transition hover:bg-white">Conheça o processo <span aria-hidden="true">↓</span></a>
+            <a href="#diagrama" class="rounded-xl border border-white/25 px-5 py-3 font-semibold text-white transition hover:border-teal hover:text-lime">Ver o fluxo</a>
+          </div>
+          <p class="mt-8 text-sm text-slate-400">Elton Bruno dos Santos Lima e Henze Fernandes Pinto <span class="px-1 text-teal">·</span> IFRN <span class="px-1 text-teal">·</span> 2026</p>
+        </div>
+
+        <aside class="rounded-3xl border border-white/10 bg-white/[.06] p-6 shadow-2xl backdrop-blur sm:p-8" aria-label="Resumo do processo">
+          <div class="mb-6 flex items-start justify-between">
+            <div>
+              <p class="text-sm font-medium text-slate-400">Ritmo de trabalho</p>
+              <p class="mt-1 text-3xl font-bold">1–2 <span class="text-xl font-medium text-slate-300">semanas</span></p>
+            </div>
+            <span class="rounded-full bg-teal/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-teal">Iterativo</span>
+          </div>
+          <div class="space-y-3">
+            <div class="flex items-center gap-3 rounded-xl bg-white/[.06] p-3">
+              <span class="grid h-8 w-8 place-items-center rounded-lg bg-lime/15 text-lime">01</span>
+              <span class="text-sm text-slate-200">Escolher o que gera valor</span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-white/[.06] p-3">
+              <span class="grid h-8 w-8 place-items-center rounded-lg bg-teal/15 text-teal">02</span>
+              <span class="text-sm text-slate-200">Construir e validar em conjunto</span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-white/[.06] p-3">
+              <span class="grid h-8 w-8 place-items-center rounded-lg bg-lime/15 text-lime">03</span>
+              <span class="text-sm text-slate-200">Entregar, aprender e adaptar</span>
+            </div>
+          </div>
+          <div class="mt-6 border-t border-white/10 pt-5">
+            <p class="text-xs font-semibold uppercase tracking-[.16em] text-slate-400">Inspirado em</p>
+            <p class="mt-2 text-sm font-medium text-white">Scrum <span class="text-teal">·</span> Kanban <span class="text-teal">·</span> XP</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
+    <section id="ciclo" class="scroll-mt-8">
+      <div class="grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:items-start">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[.18em] text-teal">01 · Visão geral</p>
+          <h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Um ciclo curto, um produto melhor.</h2>
+          <p class="mt-4 leading-7 text-muted">A equipe trabalha em iterações de uma ou duas semanas. Cada ciclo transforma prioridades em uma parte funcional do produto, pronta para receber feedback.</p>
+        </div>
+        <div class="rounded-3xl bg-white p-6 shadow-card sm:p-8">
+          <h3 class="text-lg font-bold">Três acordos que mantêm a qualidade</h3>
+          <ol class="mt-5 space-y-4">
+            <li class="flex gap-4"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-teal/10 text-sm font-bold text-teal">1</span><span class="leading-6 text-muted">Toda tarefa fica visível no quadro Kanban.</span></li>
+            <li class="flex gap-4"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-teal/10 text-sm font-bold text-teal">2</span><span class="leading-6 text-muted">Nenhum código entra na branch principal sem revisão de outra pessoa.</span></li>
+            <li class="flex gap-4"><span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-teal/10 text-sm font-bold text-teal">3</span><span class="leading-6 text-muted">Só é entregue o que cumpre a <strong class="text-ink">Definição de Pronto</strong>: critérios atendidos, testes passando, código revisado e funcionando em homologação.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="diagrama" class="mt-16 scroll-mt-8 sm:mt-24">
+      <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[.18em] text-teal">02 · Fluxo e ciclo de vida</p>
+          <h2 class="mt-2 text-3xl font-black tracking-tight">Do problema à próxima melhoria</h2>
+        </div>
+        <p class="max-w-md text-sm leading-6 text-muted">O acompanhamento acontece durante todo o ciclo. Se algo não passar nos testes, volta para desenvolvimento.</p>
+      </div>
+      <div class="diagram-scroll overflow-x-auto rounded-3xl border border-slate-200 bg-white p-5 shadow-card sm:p-8">
+        <pre class="mermaid">
+flowchart TD
+  I((Início)) --> A1(1. Descobrir e priorizar)
+  A1 --> A2(2. Planejar a iteração)
+  A2 --> A3(3. Projetar)
+  A3 --> A4(4. Codificar)
+  A4 --> A5(5. Testar)
+  A5 --> D1{Passou?}
+  D1 -- não --> A4
+  D1 -- sim --> A6(6. Implantar)
+  A6 --> A7(7. Revisar e melhorar)
+  A7 --> D2{Há mais itens?}
+  D2 -- sim --> A2
+  D2 -- não --> F(((Fim)))
+  A8(8. Acompanhar o trabalho) -.- A3
+  A8 -.- A4
+  A8 -.- A5
+        </pre>
+      </div>
+    </section>
+
+    <section id="atividades" class="mt-16 scroll-mt-8 sm:mt-24">
+      <div class="mb-8">
+        <p class="text-sm font-bold uppercase tracking-[.18em] text-teal">03 · Como trabalhamos</p>
+        <h2 class="mt-2 text-3xl font-black tracking-tight">Atividades, papéis e práticas</h2>
+        <p class="mt-3 max-w-2xl leading-7 text-muted">Cada atividade tem um objetivo claro e artefatos leves. Os papéis indicam responsabilidades, não cargos exclusivos.</p>
+      </div>
+      <div class="grid gap-4 md:grid-cols-2">
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-teal/10 font-black text-teal">01</span><div><h3 class="text-lg font-bold">Descobrir e priorizar</h3><p class="mt-2 leading-6 text-muted">Entender o problema e ordenar o que gera mais valor.</p></div></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> PO (responsável), equipe, cliente</p><p><b>Artefatos:</b> visão do produto, backlog com histórias e critérios de aceitação</p><p><b>Práticas:</b> histórias de usuário, MoSCoW</p></div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-lime/30 font-black text-ink">02</span><div><h3 class="text-lg font-bold">Planejar a iteração <span class="text-sm font-medium text-teal">(gerência)</span></h3><p class="mt-2 leading-6 text-muted">Definir a meta e escolher o que cabe na iteração.</p></div></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> Líder Ágil (responsável), PO, equipe</p><p><b>Artefatos:</b> meta e backlog da iteração no quadro, riscos</p><p><b>Práticas:</b> Planning Poker, limite de WIP</p></div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-teal/10 font-black text-teal">03</span><div><h3 class="text-lg font-bold">Projetar</h3><p class="mt-2 leading-6 text-muted">Decidir o suficiente para começar a construir.</p></div></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> Desenvolvedor</p><p><b>Artefatos:</b> protótipo, modelo de dados, registro de decisões</p><p><b>Práticas:</b> design simples, spike</p></div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-lime/30 font-black text-ink">04</span><div><h3 class="text-lg font-bold">Codificar</h3><p class="mt-2 leading-6 text-muted">Implementar as histórias em partes pequenas.</p></div></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> Desenvolvedor</p><p><b>Artefatos:</b> código versionado, pull requests</p><p><b>Práticas:</b> branches curtas, code review, programação em par</p></div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-teal/10 font-black text-teal">05</span><div><h3 class="text-lg font-bold">Testar</h3><p class="mt-2 leading-6 text-muted">Verificar qualidade e critérios de aceitação.</p></div></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> Analista de QA (responsável), Desenvolvedor</p><p><b>Artefatos:</b> testes automatizados, registro de bugs</p><p><b>Práticas:</b> TDD nas partes críticas, integração contínua</p></div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-lime/30 font-black text-ink">06</span><div><h3 class="text-lg font-bold">Implantar</h3><p class="mt-2 leading-6 text-muted">Publicar em homologação e depois em produção, com forma de voltar atrás.</p></div></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> DevOps (responsável), QA</p><p><b>Artefatos:</b> versão publicada, notas de versão, guia de implantação</p><p><b>Práticas:</b> CI/CD, contêineres, entregas pequenas</p></div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-teal/10 font-black text-teal">07</span><div><h3 class="text-lg font-bold">Revisar e melhorar <span class="text-sm font-medium text-teal">(gerência)</span></h3><p class="mt-2 leading-6 text-muted">Mostrar o resultado, colher feedback e ajustar o processo.</p></div></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> Líder Ágil (responsável), PO, equipe, cliente</p><p><b>Artefatos:</b> feedback no backlog, ações de melhoria</p><p><b>Práticas:</b> review, retrospectiva</p></div>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
+          <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-lime/30 font-black text-ink">08</span><div><h3 class="text-lg font-bold">Acompanhar <span class="text-sm font-medium text-teal">(contínua)</span></h3><p class="mt-2 leading-6 text-muted">Monitorar andamento, impedimentos e riscos ao longo do ciclo.</p></div></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> Líder Ágil (responsável), equipe</p><p><b>Artefatos:</b> quadro e lista de riscos atualizados</p><p><b>Práticas:</b> daily curta ou assíncrona</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="papeis" class="mt-16 scroll-mt-8 sm:mt-24">
+      <div class="mb-7">
+        <p class="text-sm font-bold uppercase tracking-[.18em] text-teal">04 · Responsabilidades</p>
+        <h2 class="mt-2 text-3xl font-black tracking-tight">Papéis que colaboram</h2>
+        <p class="mt-3 leading-7 text-muted">Papéis são responsabilidades, não cargos: em equipes pequenas, uma pessoa pode acumular vários.</p>
+      </div>
+      <div class="overflow-x-auto rounded-3xl bg-white shadow-card">
+        <table class="w-full min-w-[640px] border-collapse text-left text-sm">
+          <thead class="bg-navy text-white"><tr><th class="px-6 py-4 font-semibold">Papel</th><th class="px-6 py-4 font-semibold">Responsabilidade</th><th class="px-6 py-4 font-semibold">Atividades</th></tr></thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="px-6 py-4 font-bold">Product Owner</td><td class="px-6 py-4 text-muted">Representa o cliente e prioriza o backlog.</td><td class="px-6 py-4">1, 2, 7</td></tr>
+            <tr><td class="px-6 py-4 font-bold">Líder Ágil</td><td class="px-6 py-4 text-muted">Facilita, remove impedimentos e cuida dos riscos.</td><td class="px-6 py-4">2, 7, 8</td></tr>
+            <tr><td class="px-6 py-4 font-bold">Desenvolvedor</td><td class="px-6 py-4 text-muted">Projeta, codifica e testa.</td><td class="px-6 py-4">1 a 5, 7, 8</td></tr>
+            <tr><td class="px-6 py-4 font-bold">Analista de QA</td><td class="px-6 py-4 text-muted">Define a estratégia de testes e valida as entregas.</td><td class="px-6 py-4">5, 6</td></tr>
+            <tr><td class="px-6 py-4 font-bold">DevOps</td><td class="px-6 py-4 text-muted">Mantém ambientes, pipeline e publicação.</td><td class="px-6 py-4">6</td></tr>
+            <tr><td class="px-6 py-4 font-bold">Cliente</td><td class="px-6 py-4 text-muted">Informa necessidades e avalia o resultado.</td><td class="px-6 py-4">1, 7</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="liberdade" class="mt-16 scroll-mt-8 sm:mt-24">
+      <div class="overflow-hidden rounded-3xl bg-navy text-white">
+        <div class="grid gap-8 p-7 sm:p-10 lg:grid-cols-[.8fr_1.2fr] lg:items-center lg:p-12">
+          <div>
+            <p class="text-sm font-bold uppercase tracking-[.18em] text-lime">05 · Autonomia com propósito</p>
+            <h2 class="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Estrutura leve.<br><span class="text-teal">Equipe livre.</span></h2>
+            <p class="mt-4 leading-7 text-slate-300">O processo orienta o trabalho sem engessar as decisões do dia a dia.</p>
+          </div>
+          <ul class="grid gap-3 sm:grid-cols-2">
+            <li class="rounded-2xl border border-white/10 bg-white/[.05] p-5"><span class="text-xl text-lime">↗</span><p class="mt-2 leading-6 text-slate-200">Cada pessoa puxa a próxima tarefa do quadro; ninguém distribui tarefas.</p></li>
+            <li class="rounded-2xl border border-white/10 bg-white/[.05] p-5"><span class="text-xl text-teal">⌘</span><p class="mt-2 leading-6 text-slate-200">A equipe escolhe ferramentas, duração da iteração e quando usar práticas como pair ou TDD.</p></li>
+            <li class="rounded-2xl border border-white/10 bg-white/[.05] p-5"><span class="text-xl text-lime">⟳</span><p class="mt-2 leading-6 text-slate-200">Projetar, codificar e testar podem se sobrepor dentro da iteração.</p></li>
+            <li class="rounded-2xl border border-white/10 bg-white/[.05] p-5"><span class="text-xl text-teal">✳</span><p class="mt-2 leading-6 text-slate-200">Em cada retrospectiva, a equipe decide o que manter, ajustar ou deixar de fazer.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-8">
+      <p><strong class="text-ink">FlexDev</strong> · Processo ágil para o PDS Corporativo</p>
+      <a href="#" class="font-semibold text-teal transition hover:text-ink">Voltar ao início ↑</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: "base",
+      themeVariables: {
+        primaryColor: "#e5f7f4",
+        primaryTextColor: "#101b2d",
+        primaryBorderColor: "#12b8a6",
+        lineColor: "#617080",
+        secondaryColor: "#f3f8df",
+        tertiaryColor: "#ffffff",
+        fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif"
+      }
+    });
+  </script>
+</body>
+</html>
