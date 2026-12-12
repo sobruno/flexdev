@@ -128,28 +128,28 @@
       <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
         <div>
           <p class="text-sm font-bold uppercase tracking-[.18em] text-teal">02 · Fluxo e ciclo de vida</p>
-          <h2 class="mt-2 text-3xl font-black tracking-tight">Do problema à próxima melhoria</h2>
+          <h2 class="mt-2 text-3xl font-black tracking-tight">Fluxo de atividades do FlexDev</h2>
         </div>
         <p class="max-w-md text-sm leading-6 text-muted">O acompanhamento acontece durante todo o ciclo. Se algo não passar nos testes, volta para desenvolvimento.</p>
       </div>
       <div class="diagram-scroll overflow-x-auto rounded-3xl border border-slate-200 bg-white p-5 shadow-card sm:p-8">
         <pre class="mermaid">
-flowchart TD
-  I((Início)) --> A1(1. Descobrir e priorizar)
-  A1 --> A2(2. Planejar a iteração)
-  A2 --> A3(3. Projetar)
-  A3 --> A4(4. Codificar)
-  A4 --> A5(5. Testar)
+flowchart TB
+  I((Início)) --> A1(["1. Descobrir e priorizar"])
+  A1 --> A2(["2. Planejar a iteração"])
+  A2 --> A3(["3. Projetar"])
+  A3 --> A4(["4. Codificar"])
+  A4 --> A5(["5. Testar"])
   A5 --> D1{Passou?}
   D1 -- não --> A4
-  D1 -- sim --> A6(6. Implantar)
-  A6 --> A7(7. Revisar e melhorar)
+  D1 -- sim --> A6(["6. Implantar"])
+  A6 --> A7(["7. Revisar e melhorar"])
   A7 --> D2{Há mais itens?}
   D2 -- sim --> A2
   D2 -- não --> F(((Fim)))
-  A8(8. Acompanhar o trabalho) -.- A3
-  A8 -.- A4
-  A8 -.- A5
+  A3 -.- A8(["8. Acompanhar o trabalho<br/>gerência contínua"])
+  A4 -.- A8
+  A5 -.- A8
         </pre>
       </div>
     </section>
@@ -163,7 +163,7 @@ flowchart TD
       <div class="grid gap-4 md:grid-cols-2">
         <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
           <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-teal/10 font-black text-teal">01</span><div><h3 class="text-lg font-bold">Descobrir e priorizar</h3><p class="mt-2 leading-6 text-muted">Entender o problema e ordenar o que gera mais valor.</p></div></div>
-          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> PO (responsável), equipe, cliente</p><p><b>Artefatos:</b> visão do produto, backlog com histórias e critérios de aceitação</p><p><b>Práticas:</b> histórias de usuário, MoSCoW</p></div>
+          <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm leading-6"><p><b>Papéis:</b> PO (responsável), equipe, cliente</p><p><b>Artefatos:</b> visão do produto, backlog com histórias e critérios de aceitação</p><p><b>Práticas:</b> histórias de usuário</p></div>
         </article>
         <article class="rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:shadow-card">
           <div class="flex items-start gap-4"><span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-lime/30 font-black text-ink">02</span><div><h3 class="text-lg font-bold">Planejar a iteração <span class="text-sm font-medium text-teal">(gerência)</span></h3><p class="mt-2 leading-6 text-muted">Definir a meta e escolher o que cabe na iteração.</p></div></div>
